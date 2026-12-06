@@ -14,245 +14,238 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/img/cut-teacher.webp" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="nav" id="nav">
-    <div class="wrap nav__inner">
-      <a href="#top" class="logo"><img src="assets/img/logo-white.png" alt="TeachUp by Skillvard" width="410" height="120" /></a>
-      <nav class="nav__links" aria-label="Primary">
-        <a href="#includes">What's included</a>
-        <a href="#course">Course</a>
-        <a href="#lab">Practice Lab</a>
-        <a href="#jobs">Jobs</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <a class="btn btn--blue btn--sm" href="https://learn.skillvard.com/affliates#/course/teachup-online-teaching-ai-tools-malayalam" target="_blank" rel="noopener">Enroll</a>
-      <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
-    </div>
-    <nav class="menu wrap" id="menu" hidden aria-label="Mobile">
-      <a href="#includes">What's included</a>
+    <a href="#top" class="logo"><img src="assets/img/logo-white.png" alt="TeachUp by Skillvard" width="410" height="120" /></a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#inside">Inside</a>
       <a href="#course">Course</a>
-      <a href="#lab">Practice Lab</a>
-      <a href="#jobs">Jobs</a>
+      <a href="#stages">Stages</a>
+      <a href="#price">Price</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn--blue btn--sm" href="https://learn.skillvard.com/affliates#/course/teachup-online-teaching-ai-tools-malayalam" target="_blank" rel="noopener">Enroll</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    <nav class="menu" id="menu" hidden aria-label="Mobile">
+      <a href="#inside">Inside</a>
+      <a href="#course">Course</a>
+      <a href="#stages">Stages</a>
+      <a href="#price">Price</a>
       <a href="#faq">FAQ</a>
     </nav>
   </header>
 
   <main id="main">
+    <!-- HERO: the logo as a poster, a teacher standing in front of it -->
     <section class="hero" id="top">
-      <div class="wrap hero__grid">
-        <div class="hero__copy">
-          <h1>Online teaching and AI skills for Kerala's teachers</h1>
-          <p class="hero__lead">A step-by-step video course in Malayalam, a practice lab to try every skill, and a free board of online teaching jobs. Learn Google Meet, Canva, ChatGPT and Gemini, then use them to find work and students.</p>
-          <div class="actions">
-            <a class="btn btn--blue btn--lg" href="https://learn.skillvard.com/affliates#/course/teachup-online-teaching-ai-tools-malayalam" target="_blank" rel="noopener">Enroll for ₹1,499</a>
-            <a class="btn btn--line btn--lg" href="https://jobs.teachup.in/" target="_blank" rel="noopener">Browse teaching jobs</a>
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="hero__copy">
+        <p class="hero__label"><span class="ml">മലയാളത്തിൽ</span> · for Kerala's teachers</p>
+        <h1>Learn to teach online, use AI every day, and find your first students.</h1>
+        <div class="actions">
+          <a class="btn btn--blue btn--lg" href="https://learn.skillvard.com/affliates#/course/teachup-online-teaching-ai-tools-malayalam" target="_blank" rel="noopener">Enroll for ₹1,499</a>
+          <a class="btn btn--ghost btn--lg" href="https://jobs.teachup.in/" target="_blank" rel="noopener">Browse jobs</a>
+        </div>
+      </div>
+      <ul class="hero__facts">
+        <li><b>58</b>video lessons</li>
+        <li><b>146</b>practice activities</li>
+        <li><b>₹0</b>to use the job board</li>
+      </ul>
+
+      <div class="stage" aria-hidden="true">
+        <p class="word">teach<span>up</span></p>
+        <img class="obj obj--cap" src="assets/img/cut-cap.webp" alt="" data-x="-120" data-y="-80" data-r="-14" width="520" height="498" />
+        <img class="obj obj--chalk" src="assets/img/cut-chalk.webp" alt="" data-x="-80" data-y="60" data-r="10" width="481" height="520" />
+        <img class="teacher" src="assets/img/cut-teacher.webp" alt="" width="718" height="1100" />
+        <p class="word word--line">teach<span>up</span></p>
+        <img class="obj obj--laptop" src="assets/img/cut-laptop.webp" alt="" data-x="-160" data-y="40" data-r="-6" width="900" height="611" />
+        <img class="obj obj--phone" src="assets/img/cut-phone.webp" alt="" data-x="150" data-y="30" data-r="8" width="463" height="700" />
+        <img class="obj obj--plane" src="assets/img/cut-plane.webp" alt="" data-x="180" data-y="-120" data-r="12" width="520" height="401" />
+      </div>
+    </section>
+
+    <!-- Two crossed tapes -->
+    <section class="tapes" aria-label="Tools covered in the course">
+      <div class="tape tape--blue"><div class="tape__track"><span>Google Meet</span><span>Canva</span><span>ChatGPT</span><span>Gemini</span><span>NotebookLM</span><span>Google Forms</span><span>Google Classroom</span><span>WhatsApp</span><span>LinkedIn</span><span aria-hidden="true">Google Meet</span><span aria-hidden="true">Canva</span><span aria-hidden="true">ChatGPT</span><span aria-hidden="true">Gemini</span><span aria-hidden="true">NotebookLM</span><span aria-hidden="true">Google Forms</span><span aria-hidden="true">Google Classroom</span><span aria-hidden="true">WhatsApp</span><span aria-hidden="true">LinkedIn</span></div></div>
+      <div class="tape tape--orange" aria-hidden="true"><div class="tape__track ml"><span>ഓൺലൈൻ ക്ലാസ്</span><span>AI ടൂളുകൾ</span><span>ടീച്ചിംഗ് ജോലികൾ</span><span>ആദ്യ വിദ്യാർത്ഥികൾ</span><span>ഓൺലൈൻ ക്ലാസ്</span><span>AI ടൂളുകൾ</span><span>ടീച്ചിംഗ് ജോലികൾ</span><span>ആദ്യ വിദ്യാർത്ഥികൾ</span><span>ഓൺലൈൻ ക്ലാസ്</span><span>AI ടൂളുകൾ</span><span>ടീച്ചിംഗ് ജോലികൾ</span><span>ആദ്യ വിദ്യാർത്ഥികൾ</span></div></div>
+    </section>
+
+    <!-- Statement that fills in as you scroll -->
+    <section class="say">
+      <p class="say__text" data-words>
+        You already know how to teach. TeachUp shows you how to do it
+        <span class="pic"><img src="assets/img/hero.jpg" alt="" width="1600" height="1067" loading="lazy" /></span>
+        online, how to use AI
+        <span class="pic pic--blue"><img src="assets/img/ht-lab.jpg" alt="" width="820" height="820" loading="lazy" /></span>
+        every day, and how to find your first
+        <span class="pic"><img src="assets/img/aud-tutor.jpg" alt="" width="1024" height="1024" loading="lazy" /></span>
+        students.
+      </p>
+    </section>
+
+    <!-- Pinned sideways scroll through the three products -->
+    <section class="hs" id="inside">
+      <div class="hs__pin">
+        <div class="hs__track">
+          <div class="panel panel--intro">
+            <h2>Three tools. One path from your first class to your first students.</h2>
+            <p>Scroll to see each one <span aria-hidden="true">→</span></p>
           </div>
+
+          <article class="panel panel--blue">
+            <div class="panel__text">
+              <p class="panel__tag">The course</p>
+              <h3>Online Teaching and AI Tools, <span class="ml">മലയാളത്തിൽ</span></h3>
+              <p>10 sections, 25 modules and 58 screen-demo videos, about 14 hours in all. Every lesson is explained in Malayalam, on both computer and mobile.</p>
+              <a class="btn btn--white" href="https://learn.skillvard.com/affliates#/course/teachup-online-teaching-ai-tools-malayalam" target="_blank" rel="noopener">Enroll for ₹1,499</a>
+            </div>
+            <div class="panel__art">
+              <img class="panel__photo" src="assets/img/ht-course.jpg" alt="A teacher recording a video lesson at home" width="820" height="820" loading="lazy" />
+              <img class="panel__obj float" src="assets/img/cut-laptop.webp" alt="" width="900" height="611" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="panel panel--orange">
+            <div class="panel__text">
+              <p class="panel__tag">Practice Lab</p>
+              <h3>146 activities you do yourself</h3>
+              <p>Short, hands-on tasks in English or Malayalam, like admitting students to a Meet call or building a Google Forms quiz. The lab tracks what you've finished.</p>
+              <ul class="chips"><li>Teach Online</li><li>AI for Teachers</li><li>Teaching Content</li><li>Online Classroom</li><li>Digital Skills</li><li>Education Resources</li><li>Professional Profile</li><li>Teaching Jobs</li><li>Find Students</li><li>Build a Course</li></ul>
+              <a class="btn btn--navy" href="https://labs.teachup.in/#" target="_blank" rel="noopener">Open the lab</a>
+            </div>
+            <div class="panel__art">
+              <img class="panel__photo" src="assets/img/ht-lab.jpg" alt="A teacher practising on a laptop and phone" width="820" height="820" loading="lazy" />
+              <img class="panel__obj panel__obj--sm float" src="assets/img/cut-chalk.webp" alt="" width="481" height="520" loading="lazy" />
+            </div>
+          </article>
+
+          <article class="panel panel--white">
+            <div class="panel__text">
+              <p class="panel__tag">TeachUp Jobs</p>
+              <h3>Online teaching jobs in Kerala</h3>
+              <p>Vacancies from academies' public posts, checked with AI and de-duplicated. Filter by subject, class, syllabus, pay, job type and experience.</p>
+              <p class="warn"><b>Free for teachers. Never pay to get a job.</b> TeachUp isn't the employer, so confirm details with the academy before you share documents.</p>
+              <a class="btn btn--blue" href="https://jobs.teachup.in/" target="_blank" rel="noopener">Browse jobs</a>
+            </div>
+            <div class="panel__art">
+              <img class="panel__photo" src="assets/img/ht-jobs.jpg" alt="Hands holding a phone showing teaching job listings" width="820" height="820" loading="lazy" />
+              <img class="panel__obj panel__obj--phone float" src="assets/img/cut-phone.webp" alt="" width="463" height="700" loading="lazy" />
+            </div>
+          </article>
         </div>
-        <figure class="hero__pic bracket">
-          <img src="assets/img/hero.jpg" alt="A Kerala teacher smiling while teaching an online class from home" width="1600" height="1067" fetchpriority="high" />
-        </figure>
-      </div>
-      <div class="wrap">
-        <dl class="facts">
-          <div><dt>58</dt><dd>video lessons</dd></div>
-          <div><dt>~14 h</dt><dd>of teaching, in Malayalam</dd></div>
-          <div><dt>146</dt><dd>practice activities</dd></div>
-          <div><dt>₹0</dt><dd>for teachers to use the job board</dd></div>
-        </dl>
       </div>
     </section>
 
-    <section class="band" id="includes">
+    <!-- Who it's for: halftone portraits that turn to colour -->
+    <section class="who">
       <div class="wrap">
-        <h2>What TeachUp includes</h2>
-        <p class="intro">Three parts that work together. Learn a skill in the course, try it in the lab, and look for work on the job board.</p>
-        <div class="products">
-          <a class="product reveal" href="https://learn.skillvard.com/affliates#/course/teachup-online-teaching-ai-tools-malayalam" target="_blank" rel="noopener">
-            <img src="assets/img/course.jpg" alt="A teacher recording a video lesson at home" loading="lazy" width="1024" height="1024" />
-            <div class="product__body">
-              <h3>The course</h3>
-              <p>10 sections and 58 screen-demo videos, explained in Malayalam on both computer and mobile. One payment of ₹1,499.</p>
-              <span class="more">Enroll</span>
-            </div>
-          </a>
-          <a class="product reveal" href="https://labs.teachup.in/#" target="_blank" rel="noopener">
-            <img src="assets/img/lab.jpg" alt="A teacher practising on a laptop and phone" loading="lazy" width="1024" height="1024" />
-            <div class="product__body">
-              <h3>Practice Lab</h3>
-              <p>146 hands-on activities in English or Malayalam. Do each task yourself before you do it in a real class.</p>
-              <span class="more">Open the lab</span>
-            </div>
-          </a>
-          <a class="product reveal" href="https://jobs.teachup.in/" target="_blank" rel="noopener">
-            <img src="assets/img/jobs.jpg" alt="Hands holding a phone showing teaching job listings" loading="lazy" width="1024" height="1024" />
-            <div class="product__body">
-              <h3>TeachUp Jobs</h3>
-              <p>Online and work-from-home tutor vacancies across Kerala, checked with AI. Free for teachers.</p>
-              <span class="more">Browse jobs</span>
-            </div>
-          </a>
-        </div>
-        <p class="aside">Want the full course outline with lesson previews? <a href="https://skillvard.com/teachup" target="_blank" rel="noopener">See it on skillvard.com/teachup</a></p>
-      </div>
-    </section>
-
-    <section class="band band--tint" id="for-you">
-      <div class="wrap">
-        <h2>Who the course is for</h2>
+        <h2 class="big">Made for Kerala's teachers, and those about to be</h2>
         <div class="people">
-          <article class="reveal">
-            <img src="assets/img/aud-teacher.jpg" alt="A school teacher holding a tablet in a classroom" loading="lazy" width="1024" height="1024" />
-            <h3>School teachers</h3>
-            <p>Moving classes online or upgrading digital skills.</p>
+          <article class="person" tabindex="0">
+            <div class="person__pic"><img src="assets/img/ht-aud-teacher.jpg" alt="" width="820" height="820" loading="lazy" /><img class="person__color" src="assets/img/aud-teacher.jpg" alt="A school teacher holding a tablet in a classroom" width="1024" height="1024" loading="lazy" /></div>
+            <h3>School teachers</h3><p>Moving classes online or upgrading digital skills.</p>
           </article>
-          <article class="reveal">
-            <img src="assets/img/aud-bed.jpg" alt="A young B.Ed graduate on a college campus" loading="lazy" width="1024" height="1024" />
-            <h3>B.Ed and TTC graduates</h3>
-            <p>Starting a teaching career and want a modern edge.</p>
+          <article class="person" tabindex="0">
+            <div class="person__pic"><img src="assets/img/ht-aud-bed.jpg" alt="" width="820" height="820" loading="lazy" /><img class="person__color" src="assets/img/aud-bed.jpg" alt="A young B.Ed graduate on a college campus" width="1024" height="1024" loading="lazy" /></div>
+            <h3>B.Ed and TTC graduates</h3><p>Starting a teaching career and want a modern edge.</p>
           </article>
-          <article class="reveal">
-            <img src="assets/img/aud-home.jpg" alt="A homemaker teaching a child online at her dining table" loading="lazy" width="1024" height="1024" />
-            <h3>Homemakers</h3>
-            <p>Restarting a teaching career from home, on their own time.</p>
+          <article class="person" tabindex="0">
+            <div class="person__pic"><img src="assets/img/ht-aud-home.jpg" alt="" width="820" height="820" loading="lazy" /><img class="person__color" src="assets/img/aud-home.jpg" alt="A homemaker teaching a child online at her dining table" width="1024" height="1024" loading="lazy" /></div>
+            <h3>Homemakers</h3><p>Restarting a teaching career from home, on their own time.</p>
           </article>
-          <article class="reveal">
-            <img src="assets/img/aud-tutor.jpg" alt="A home tutor helping a student with a notebook" loading="lazy" width="1024" height="1024" />
-            <h3>Home tutors</h3>
-            <p>Want more students and a professional online presence.</p>
+          <article class="person" tabindex="0">
+            <div class="person__pic"><img src="assets/img/ht-aud-tutor.jpg" alt="" width="820" height="820" loading="lazy" /><img class="person__color" src="assets/img/aud-tutor.jpg" alt="A home tutor helping a student with a notebook" width="1024" height="1024" loading="lazy" /></div>
+            <h3>Home tutors</h3><p>Want more students and a professional online presence.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="band band--navy" id="stages">
-      <div class="wrap">
-        <h2>The course moves through four stages</h2>
-        <p class="intro">Each stage builds on the one before.</p>
-        <ol class="stages">
-          <li class="reveal"><span class="stage">Skills</span><h3>Teach online with confidence</h3><p>Google Meet, Canva, Drive, Docs, Forms, PDFs, WhatsApp, classroom management and productivity.</p></li>
-          <li class="reveal"><span class="stage">AI</span><h3>Work faster with AI</h3><p>Prompting, ChatGPT, Gemini in Workspace, NotebookLM, AI presentations, voice and video, and five hands-on projects.</p></li>
-          <li class="reveal"><span class="stage">Identity</span><h3>Look professional</h3><p>A teacher CV built with AI, a LinkedIn profile, job search, AI-assisted applications and interview practice.</p></li>
-          <li class="reveal"><span class="stage">Students</span><h3>Start getting students</h3><p>Choose a niche, build a tutor profile and a personal website, and reach your first students.</p></li>
+    <!-- Stages: a sticky counter beside the four stages -->
+    <section class="stages" id="stages">
+      <div class="wrap stages__grid">
+        <div class="stages__pin">
+          <p class="stages__label">Stage</p>
+          <p class="stages__num" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span></p>
+          <p class="stages__of">of 4, each building on the one before</p>
+        </div>
+        <ol class="stages__list">
+          <li class="st" data-i="0"><p class="st__tag">Skills</p><h3>Teach online with confidence</h3><p>Google Meet, Canva, Drive, Docs, Forms, PDFs, WhatsApp, classroom management and productivity.</p></li>
+          <li class="st" data-i="1"><p class="st__tag">AI</p><h3>Work faster with AI</h3><p>Prompting, ChatGPT, Gemini in Workspace, NotebookLM, AI presentations, voice and video, and five hands-on projects.</p></li>
+          <li class="st" data-i="2"><p class="st__tag">Identity</p><h3>Look professional</h3><p>A teacher CV built with AI, a LinkedIn profile, job search, AI-assisted applications and interview practice.</p></li>
+          <li class="st" data-i="3"><p class="st__tag">Students</p><h3>Start getting students</h3><p>Choose a niche, build a tutor profile and a personal website, and reach your first students.</p><p class="st__bonus">Bonus: plan your own online course with AI.</p></li>
         </ol>
-        <p class="bonus">Bonus module: plan your own online course with AI.</p>
       </div>
     </section>
 
-    <section class="band" id="course">
-      <div class="wrap course">
-        <div class="course__side">
-          <h2>What each section covers</h2>
-          <p class="intro">Every lesson is a real screen demo you follow along with. Narration is in Malayalam, with tech terms kept in English so you recognise them in the apps.</p>
-          <ul class="ticks">
-            <li>Computer and mobile versions of most lessons, so a phone is enough to start</li>
-            <li>Slides and PDF notes for key modules</li>
-            <li>No technical background needed</li>
-          </ul>
-          <div class="teacher">
-            <span class="teacher__mark" aria-hidden="true">SP</span>
-            <p><b>Taught by Shibil P, AI Educator.</b> He is on camera throughout and explains every lesson in Malayalam.</p>
+    <!-- Curriculum -->
+    <section class="course" id="course">
+      <div class="wrap">
+        <div class="course__head">
+          <h2 class="big">What each section covers</h2>
+          <div class="course__meta">
+            <p>Real screen demos you follow along with. Narration in Malayalam, tech terms in English. Computer and mobile versions of most lessons, plus slides and PDF notes for key modules.</p>
+            <div class="tutor"><span aria-hidden="true">SP</span><p><b>Taught by Shibil P, AI Educator.</b> On camera throughout, explaining every lesson in Malayalam.</p></div>
           </div>
         </div>
-        <div class="sections">
-          <details open><summary><span class="num">1</span><span class="t">Get Ready to Teach Online<small>6 modules · 17 videos · 4 h 59 min</small></span></summary><p>Google Meet, Canva for Teachers, PDFs on Mobile, Google Drive, Google Docs, Google Forms</p></details>
-          <details><summary><span class="num">2</span><span class="t">Become an AI-Powered Teacher<small>5 modules · 15 videos · 3 h 26 min</small></span></summary><p>AI prompting, ChatGPT for Teachers, Gemini with Google Workspace, AI content creation (voice, presentations, video), NotebookLM</p></details>
-          <details><summary><span class="num">3</span><span class="t">Create Better Teaching Content<small>1 module · 3 videos · 40 min</small></span></summary><p>Projects: presentations, worksheets, online quizzes and videos made with AI</p></details>
-          <details><summary><span class="num">4</span><span class="t">Run Your Online Classroom<small>3 modules · 4 videos · 1 h 12 min</small></span></summary><p>Online classroom management, WhatsApp for teaching, interactive online teaching</p></details>
-          <details><summary><span class="num">5</span><span class="t">Teacher Productivity and Digital Skills<small>1 module · 3 videos · 33 min</small></span></summary><p>Mobile productivity, browser skills and file management</p></details>
-          <details><summary><span class="num">6</span><span class="t">Government Educational Resources<small>1 module · 1 video · 20 min</small></span></summary><p>KITE, Samagra, ePathshala, NCERT, SWAYAM and other government portals</p></details>
-          <details><summary><span class="num">7</span><span class="t">Build Your Professional Identity<small>2 modules · 6 videos · 1 h 29 min</small></span></summary><p>A teacher CV made with AI, and your LinkedIn profile</p></details>
-          <details><summary><span class="num">8</span><span class="t">Find Teaching Opportunities<small>3 modules · 3 videos · 42 min</small></span></summary><p>Finding jobs, applying with AI, interview practice with AI</p></details>
-          <details><summary><span class="num">9</span><span class="t">Start Teaching and Get Students<small>3 modules · 5 videos · 44 min</small></span></summary><p>Choosing a niche, a tutor profile, your first students, a personal website</p></details>
-          <details><summary><span class="num">10</span><span class="t">Build Your First Online Course<small>Bonus · 1 video · 19 min</small></span></summary><p>Plan a course of your own with AI</p></details>
+        <div class="rows">
+          <details><summary><span class="n">01</span><span class="t">Get Ready to Teach Online</span><span class="d">6 modules · 4 h 59 min</span></summary><p>Google Meet, Canva for Teachers, PDFs on Mobile, Google Drive, Google Docs, Google Forms</p></details>
+          <details><summary><span class="n">02</span><span class="t">Become an AI-Powered Teacher</span><span class="d">5 modules · 3 h 26 min</span></summary><p>AI prompting, ChatGPT for Teachers, Gemini with Google Workspace, AI content creation (voice, presentations, video), NotebookLM</p></details>
+          <details><summary><span class="n">03</span><span class="t">Create Better Teaching Content</span><span class="d">1 module · 40 min</span></summary><p>Projects: presentations, worksheets, online quizzes and videos made with AI</p></details>
+          <details><summary><span class="n">04</span><span class="t">Run Your Online Classroom</span><span class="d">3 modules · 1 h 12 min</span></summary><p>Online classroom management, WhatsApp for teaching, interactive online teaching</p></details>
+          <details><summary><span class="n">05</span><span class="t">Teacher Productivity and Digital Skills</span><span class="d">1 module · 33 min</span></summary><p>Mobile productivity, browser skills and file management</p></details>
+          <details><summary><span class="n">06</span><span class="t">Government Educational Resources</span><span class="d">1 module · 20 min</span></summary><p>KITE, Samagra, ePathshala, NCERT, SWAYAM and other government portals</p></details>
+          <details><summary><span class="n">07</span><span class="t">Build Your Professional Identity</span><span class="d">2 modules · 1 h 29 min</span></summary><p>A teacher CV made with AI, and your LinkedIn profile</p></details>
+          <details><summary><span class="n">08</span><span class="t">Find Teaching Opportunities</span><span class="d">3 modules · 42 min</span></summary><p>Finding jobs, applying with AI, interview practice with AI</p></details>
+          <details><summary><span class="n">09</span><span class="t">Start Teaching and Get Students</span><span class="d">3 modules · 44 min</span></summary><p>Choosing a niche, a tutor profile, your first students, a personal website</p></details>
+          <details><summary><span class="n">10</span><span class="t">Build Your First Online Course</span><span class="d">Bonus · 19 min</span></summary><p>Plan a course of your own with AI</p></details>
+        </div>
+        <p class="course__more">Lesson-by-lesson outline: <a href="https://skillvard.com/teachup" target="_blank" rel="noopener">skillvard.com/teachup</a></p>
+      </div>
+    </section>
+
+    <!-- Price as a poster -->
+    <section class="price" id="price">
+      <div class="wrap">
+        <p class="price__big"><span>₹</span>1,499</p>
+        <div class="price__grid">
+          <div>
+            <h2>After the course, you should be able to</h2>
+            <ul class="ticks">
+              <li>Run and manage professional online classes</li>
+              <li>Make materials in Canva and organise your work, including online tests, in Google Workspace</li>
+              <li>Use AI for lesson plans, quizzes and notes</li>
+              <li>Present yourself with an AI-made CV, a LinkedIn profile and a tutor website</li>
+              <li>Search for jobs, apply with AI help and prepare for interviews</li>
+              <li>Choose a niche and start getting students</li>
+            </ul>
+          </div>
+          <div class="price__card">
+            <p class="price__once">One-time payment, full access</p>
+            <ul>
+              <li>58 videos, about 14 hours</li>
+              <li>Computer and mobile lessons</li>
+              <li>Slides and PDF notes</li>
+              <li>Bonus module on building your own course</li>
+            </ul>
+            <a class="btn btn--white btn--lg btn--block" href="https://learn.skillvard.com/affliates#/course/teachup-online-teaching-ai-tools-malayalam" target="_blank" rel="noopener">Enroll now</a>
+            <a class="price__wa" href="https://wa.me/918129310715" target="_blank" rel="noopener">Ask a question on WhatsApp: +91 81293 10715</a>
+            <p class="price__fine">The course teaches skills and a path to students. It does not promise income or job results.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="band band--tint" id="lab">
-      <div class="wrap split">
-        <div class="lab-ui reveal" aria-hidden="true">
-          <div class="lab-ui__top"><b>Practice Lab</b><span>English | മലയാളം</span></div>
-          <div class="bar"><i style="width:38%"></i></div>
-          <ul>
-            <li class="done">Create a Meet link and admit students</li>
-            <li class="done">Design a worksheet in Canva</li>
-            <li class="done">Make a quiz with an answer key</li>
-            <li class="now">Write a prompt: role, context, task</li>
-            <li>Create an Audio Overview in NotebookLM</li>
-          </ul>
-          <small>Illustration of the lab</small>
-        </div>
-        <div>
-          <h2>Practise each skill in the Practice Lab</h2>
-          <p class="intro">146 short activities across 10 topics, in English or Malayalam. Each one asks you to do a real task, like admitting students to a Meet call or building a Google Forms quiz, and keeps track of what you've finished.</p>
-          <ul class="tags">
-            <li>Teach Online</li><li>AI for Teachers</li><li>Teaching Content</li><li>Online Classroom</li><li>Digital Skills</li><li>Education Resources</li><li>Professional Profile</li><li>Teaching Jobs</li><li>Find Students</li><li>Build a Course</li>
-          </ul>
-          <a class="btn btn--navy btn--lg" href="https://labs.teachup.in/#" target="_blank" rel="noopener">Open the Practice Lab</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="band" id="jobs">
-      <div class="wrap split split--rev">
-        <div>
-          <h2>Find online teaching jobs in Kerala</h2>
-          <p class="intro">TeachUp Jobs gathers vacancies from academies' public posts, checks them with AI and removes duplicates. Each listing shows the subject, class, syllabus, pay and how to apply.</p>
-          <ul class="ticks">
-            <li>Filter by subject, class, syllabus, pay, job type and experience</li>
-            <li>Save jobs and browse a directory of academies</li>
-            <li>Part-time and full-time roles, for freshers and experienced teachers</li>
-          </ul>
-          <p class="warn"><b>Never pay to get a job.</b> TeachUp Jobs is free for teachers and is not the employer. Confirm details with the academy before you share documents.</p>
-          <a class="btn btn--blue btn--lg" href="https://jobs.teachup.in/" target="_blank" rel="noopener">Browse open jobs</a>
-        </div>
-        <div class="jobs-ui reveal">
-          <ul class="subj"><li class="on">English</li><li class="on">Maths</li><li>Science</li><li>Physics</li><li>Chemistry</li><li>Biology</li><li>Hindi</li><li>Malayalam</li><li>Arabic</li><li>Phonics</li></ul>
-          <article class="job"><b>Online English Tutor</b><span>Primary, classes 1 to 5</span><p>Part-time · Work from home · Freshers welcome</p></article>
-          <article class="job"><b>Maths Faculty</b><span>High school, classes 9 and 10 · CBSE</span><p>Part-time · Online · Experience required</p></article>
-          <article class="job"><b>Science Teacher</b><span>Middle school, classes 6 to 8</span><p>Online · Malayalam medium</p></article>
-          <small>Sample listings. See live jobs on jobs.teachup.in</small>
-        </div>
-      </div>
-    </section>
-
-    <section class="band band--tint" id="price">
-      <div class="wrap split">
-        <div>
-          <h2>After the course, you should be able to</h2>
-          <ul class="ticks ticks--big">
-            <li>Run and manage professional online classes</li>
-            <li>Make materials in Canva and organise your work, including online tests, in Google Workspace</li>
-            <li>Use AI for lesson plans, quizzes and notes</li>
-            <li>Present yourself with an AI-made CV, a LinkedIn profile and a tutor website</li>
-            <li>Search for jobs, apply with AI help and prepare for interviews</li>
-            <li>Choose a niche and start getting students</li>
-          </ul>
-        </div>
-        <div class="price bracket reveal">
-          <p class="price__name">Online Teaching and AI Tools, in Malayalam</p>
-          <p class="price__amt">₹1,499</p>
-          <p class="price__note">One-time payment, full access</p>
-          <ul>
-            <li>58 videos, about 14 hours</li>
-            <li>Computer and mobile lessons</li>
-            <li>Slides and PDF notes</li>
-            <li>Bonus module on building your own course</li>
-          </ul>
-          <a class="btn btn--blue btn--lg btn--block" href="https://learn.skillvard.com/affliates#/course/teachup-online-teaching-ai-tools-malayalam" target="_blank" rel="noopener">Enroll now</a>
-          <a class="price__wa" href="https://wa.me/918129310715" target="_blank" rel="noopener">Ask a question on WhatsApp (+91 81293 10715)</a>
-          <p class="price__fine">The course teaches skills and a path to students. It does not promise income or job results.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="band" id="faq">
-      <div class="wrap faq">
-        <h2>Questions</h2>
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="wrap faq__grid">
+        <h2 class="big">Questions</h2>
         <div class="faq__list">
           <details><summary>Is the course really in Malayalam?</summary><p>Yes. Every lesson is narrated in Malayalam. Technical terms stay in English so you'll recognise them in the apps.</p></details>
           <details><summary>Do I need a computer?</summary><p>No. Most lessons come in both computer and mobile versions, so a phone is enough to start.</p></details>
@@ -263,45 +256,26 @@
         </div>
       </div>
     </section>
-
-    <section class="band band--navy end">
-      <div class="wrap end__inner">
-        <h2>Start with the course, or look at the jobs first</h2>
-        <div class="actions">
-          <a class="btn btn--blue btn--lg" href="https://learn.skillvard.com/affliates#/course/teachup-online-teaching-ai-tools-malayalam" target="_blank" rel="noopener">Enroll for ₹1,499</a>
-          <a class="btn btn--line btn--lg" href="https://jobs.teachup.in/" target="_blank" rel="noopener">Browse teaching jobs</a>
-          <a class="btn btn--line btn--lg" href="https://labs.teachup.in/#" target="_blank" rel="noopener">Open the Practice Lab</a>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="footer">
-    <div class="wrap footer__grid">
-      <div>
-        <img class="footer__logo" src="assets/img/logo-white.png" alt="TeachUp by Skillvard" width="410" height="120" loading="lazy" />
-        <p>Online teaching and AI skills for Kerala's teachers.</p>
+    <div class="wrap">
+      <div class="footer__cta">
+        <h2>Start with the course, or look at the jobs first.</h2>
+        <div class="actions">
+          <a class="btn btn--blue btn--lg" href="https://learn.skillvard.com/affliates#/course/teachup-online-teaching-ai-tools-malayalam" target="_blank" rel="noopener">Enroll for ₹1,499</a>
+          <a class="btn btn--ghost btn--lg" href="https://jobs.teachup.in/" target="_blank" rel="noopener">Browse jobs</a>
+          <a class="btn btn--ghost btn--lg" href="https://labs.teachup.in/#" target="_blank" rel="noopener">Practice Lab</a>
+        </div>
       </div>
-      <div>
-        <h4>TeachUp</h4>
-        <a href="https://learn.skillvard.com/affliates#/course/teachup-online-teaching-ai-tools-malayalam" target="_blank" rel="noopener">Course</a>
-        <a href="https://labs.teachup.in/#" target="_blank" rel="noopener">Practice Lab</a>
-        <a href="https://jobs.teachup.in/" target="_blank" rel="noopener">Jobs</a>
-        <a href="https://skillvard.com/teachup" target="_blank" rel="noopener">Course details</a>
-      </div>
-      <div>
-        <h4>Contact</h4>
-        <a href="tel:+918129310715">+91 81293 10715</a>
-        <a href="mailto:hello@skillvard.com">hello@skillvard.com</a>
-        <a href="https://wa.me/918129310715" target="_blank" rel="noopener">WhatsApp</a>
-        <a href="https://www.skillvard.in" target="_blank" rel="noopener">www.skillvard.in</a>
-      </div>
-      <div>
-        <h4>Company</h4>
-        <p>Skillvard International LLP<br />Kozhikode, Kerala, India<br />LLPIN: ACZ-5861</p>
+      <div class="footer__grid">
+        <div><h4>TeachUp</h4><a href="https://learn.skillvard.com/affliates#/course/teachup-online-teaching-ai-tools-malayalam" target="_blank" rel="noopener">Course</a><a href="https://labs.teachup.in/#" target="_blank" rel="noopener">Practice Lab</a><a href="https://jobs.teachup.in/" target="_blank" rel="noopener">Jobs</a><a href="https://skillvard.com/teachup" target="_blank" rel="noopener">Course details</a></div>
+        <div><h4>Contact</h4><a href="tel:+918129310715">+91 81293 10715</a><a href="mailto:hello@skillvard.com">hello@skillvard.com</a><a href="https://wa.me/918129310715" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.skillvard.in" target="_blank" rel="noopener">www.skillvard.in</a></div>
+        <div><h4>Company</h4><p>Skillvard International LLP<br />Kozhikode, Kerala, India<br />LLPIN: ACZ-5861</p></div>
       </div>
     </div>
-    <p class="wrap footer__bottom">© <span id="year">2026</span> Skillvard International LLP</p>
+    <img class="footer__logo" src="assets/img/logo-white-lg.png" alt="TeachUp by Skillvard" width="1294" height="379" loading="lazy" />
+    <p class="footer__copy">© <span id="year">2026</span> Skillvard International LLP</p>
   </footer>
 
   <a class="wa" href="https://wa.me/918129310715" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
