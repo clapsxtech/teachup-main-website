@@ -5,6 +5,6 @@ Static landing page for TeachUp by Skillvard. No build step: open `index.html` o
 - `index.html` — page markup
 - `assets/css/style.css` — styles
 - `assets/js/main.js` — nav, scroll reveals, counters, parallax
-- `assets/img/` — AI-generated imagery (JPG, optimised) and favicon
+- `assets/img/` — TeachUp logo, favicon, share image and AI-generated photos
 
 Outbound links: course (affiliate) `learn.skillvard.com`, course details `skillvard.com/teachup`, jobs `jobs.teachup.in`, practice lab `labs.teachup.in`.
