@@ -7,7 +7,12 @@
   const nav = document.getElementById("nav");
   const burger = document.querySelector(".burger");
   const menu = document.getElementById("menu");
-  const setMenu = (open) => { burger.setAttribute("aria-expanded", String(open)); menu.hidden = !open; nav.classList.toggle("solid", open || scrollY > 40); };
+  const mbar = document.getElementById("mbar");
+  const setMenu = (open) => {
+    burger.setAttribute("aria-expanded", String(open)); menu.hidden = !open;
+    nav.classList.toggle("solid", open || scrollY > 40);
+    document.body.style.overflow = open ? "hidden" : "";
+  };
   burger.addEventListener("click", () => setMenu(menu.hidden));
   menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
 
@@ -44,6 +49,9 @@
   const frame = () => {
     const y = scrollY;
     nav.classList.toggle("solid", y > 40 || !menu.hidden);
+    // Phone action bar appears once the hero buttons have scrolled away
+    const nearEnd = y + vh() > document.documentElement.scrollHeight - 420;
+    mbar.classList.toggle("show", y > hero.offsetHeight * 0.75 && !nearEnd);
 
     // Hero: giant word lifts, teacher sinks, objects drift outward
     if (!reduce) {
@@ -101,6 +109,14 @@
     num.style.setProperty("--i", e.target.dataset.i);
   }), { rootMargin: "-45% 0px -45% 0px" });
   document.querySelectorAll(".st").forEach((s) => stageObserver.observe(s));
+
+  // Stage deck on phones: dots follow the card in view
+  const deck = document.querySelector(".stages__list");
+  const dots = document.querySelectorAll(".dots i");
+  const deckObserver = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) dots.forEach((d, i) => d.classList.toggle("on", i === +e.target.dataset.i));
+  }), { root: deck, threshold: 0.6 });
+  document.querySelectorAll(".st").forEach((s) => deckObserver.observe(s));
 
   // One FAQ open at a time
   const faqs = document.querySelectorAll(".faq__list details");
