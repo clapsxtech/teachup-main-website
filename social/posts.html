@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8" />
+<title>TeachUp Instagram pinned posts</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@700;800&family=Anek+Malayalam:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+/* Three 1080x1350 posts. Keep key content inside x 70..1010 so the profile grid's 3:4 crop never cuts it. */
+:root {
+  --navy: #15133a; --navy-2: #221f52; --blue: #2160ff; --sky: #9db6ff; --orange: #ff8a00;
+  --paper: #f4f6ff; --muted: #55536f; --line: #e4e6f2;
+  --brand: "Baloo Chettan 2", sans-serif; --ml: "Anek Malayalam", "Plus Jakarta Sans", sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #555; font-family: var(--ml); color: var(--navy); }
+.post { position: relative; width: 1080px; height: 1350px; overflow: hidden; margin: 0 auto 40px; padding: 80px 80px 70px; }
+.pin { position: absolute; right: 80px; top: 84px; z-index: 9; font: 700 26px/1 var(--ml); padding: 14px 24px; border-radius: 99px; }
+.logo { height: 84px; display: block; position: relative; z-index: 9; }
+.up { color: var(--blue); position: relative; }
+.up::after { content: ""; position: absolute; right: -.14em; top: .26em; width: .36em; height: .36em; border: .09em solid var(--orange); border-left: 0; border-bottom: 0; border-top-right-radius: .16em; }
+.kicker { font: 700 30px/1.2 var(--ml); color: var(--blue); }
+.handle { position: absolute; left: 80px; right: 80px; bottom: 54px; display: flex; justify-content: space-between; font: 600 26px/1 "Plus Jakarta Sans", sans-serif; opacity: .65; }
+
+/* 1 · What it is */
+.p1 { background: radial-gradient(120% 70% at 50% 38%, #2a2670 0%, var(--navy) 62%); color: #fff; padding: 0; }
+.p1 .logo { position: absolute; left: 80px; top: 76px; }
+.p1 .pin { background: rgba(255,255,255,.12); color: var(--sky); }
+.p1 .word { position: absolute; left: 0; right: 0; top: 200px; text-align: center; font: 800 250px/.8 var(--brand); letter-spacing: -.03em; color: #fff; z-index: 1; }
+.p1 .word--line { z-index: 3; color: transparent; -webkit-text-stroke: 3px rgba(255,255,255,.45); }
+.p1 .word--line .up { color: transparent; -webkit-text-stroke-color: rgba(33,96,255,.9); }
+.p1 .word--line .up::after { display: none; }
+.p1 .teacher { position: absolute; left: 50%; bottom: 320px; transform: translateX(-50%); height: 820px; z-index: 2; filter: drop-shadow(0 40px 60px rgba(0,0,0,.4)); }
+.obj { position: absolute; z-index: 4; filter: drop-shadow(0 24px 30px rgba(0,0,0,.35)); }
+.obj--cap { width: 200px; left: 80px; top: 560px; transform: rotate(-14deg); }
+.obj--plane { width: 210px; right: 70px; top: 470px; transform: rotate(10deg); }
+.obj--chalk { width: 140px; right: 110px; top: 820px; transform: rotate(18deg); }
+.p1 .copy { position: absolute; left: 0; right: 0; bottom: 0; z-index: 6; padding: 140px 80px 110px; background: linear-gradient(to bottom, rgba(21,19,58,0), var(--navy) 32%); }
+.p1 h1 { font: 800 64px/1.1 var(--ml); }
+.p1 h1 em { font-style: normal; color: var(--sky); }
+.p1 .facts { display: flex; gap: 20px; margin-top: 36px; }
+.p1 .facts div { flex: 1; padding: 22px 24px; border-radius: 28px; background: rgba(255,255,255,.08); border: 2px solid rgba(255,255,255,.12); font: 500 25px/1.25 var(--ml); color: rgba(255,255,255,.75); }
+.p1 .facts b { display: block; font: 800 64px/1 var(--brand); color: #fff; margin-bottom: 6px; }
+.p1 .facts div:nth-child(3) b { color: var(--orange); }
+
+/* 2 · Apps */
+.p2 { background: var(--paper); }
+.p2 .pin { background: #fff; color: var(--blue); border: 2px solid var(--line); }
+.p2 h2 { font: 800 80px/1.08 var(--ml); margin: 10px 0 34px; }
+.p2 h2 span { color: var(--blue); }
+.grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
+.tile { aspect-ratio: 1; min-width: 0; background: #fff; border-radius: 30px; border: 2px solid var(--line); display: grid; place-items: center; padding: 24px; box-shadow: 0 14px 30px -18px rgba(21,19,58,.35); }
+.tile { position: relative; }
+.tile img { position: absolute; inset: 24px; width: calc(100% - 48px); height: calc(100% - 48px); object-fit: contain; }
+.tile--more { background: var(--blue); border-color: var(--blue); color: #fff; font: 800 44px/1 var(--brand); }
+.tile--more small { display: block; font: 600 20px/1.2 var(--ml); text-align: center; margin-top: 6px; opacity: .85; }
+.p2 .note { margin-top: 34px; font: 600 32px/1.35 var(--ml); }
+.p2 .note b { color: var(--orange); }
+.p2 .tags { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.p2 .tags span { font: 600 24px/1 var(--ml); padding: 14px 20px; border-radius: 99px; background: #fff; border: 2px solid var(--line); }
+
+/* 3 · Price + how to join */
+.p3 { background: var(--blue); color: #fff; }
+.logopill { display: inline-block; position: relative; z-index: 9; background: var(--navy); padding: 18px 30px 14px; border-radius: 28px; }
+.logopill .logo { height: 70px; }
+.p3 .pin { background: rgba(255,255,255,.16); color: #fff; }
+.p3 .kicker { color: #fff; opacity: .8; margin-top: 44px; }
+.price { font: 800 270px/.82 var(--brand); letter-spacing: -.03em; position: relative; display: inline-block; margin-top: 20px; }
+.price small { font-size: .4em; vertical-align: .95em; margin-right: 8px; }
+.price::after { content: ""; position: absolute; right: -.2em; top: .02em; width: .3em; height: .3em; border: .07em solid var(--orange); border-left: 0; border-bottom: 0; border-top-right-radius: .14em; }
+.once { font: 600 34px/1.3 var(--ml); opacity: .9; margin-top: 18px; }
+.gets { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 36px; }
+.gets div { padding: 24px 26px; border-radius: 28px; background: rgba(255,255,255,.14); font: 600 29px/1.25 var(--ml); }
+.gets b { display: block; font: 800 46px/1 var(--brand); margin-bottom: 6px; }
+.join { margin-top: 32px; display: grid; gap: 16px; }
+.join div { display: flex; align-items: center; justify-content: space-between; padding: 30px 40px; border-radius: 99px; font: 700 36px/1 var(--ml); }
+.join small { font: 600 26px/1 "Plus Jakarta Sans", sans-serif; opacity: .85; }
+.join .a { background: #fff; color: var(--navy); }
+.join .b { background: #25d366; color: #0b2b17; }
+.p3 .phone { position: absolute; right: -50px; top: 150px; width: 290px; transform: rotate(9deg); filter: drop-shadow(0 30px 40px rgba(0,0,0,.3)); }
+.p3 .fine { margin-top: 26px; font: 500 23px/1.4 var(--ml); opacity: .75; }
+</style>
+</head>
+<body>
+
+<!-- 1 · What it is -->
+<section class="post p1">
+  <img class="logo" src="../assets/img/logo-white.png" alt="" />
+  <span class="pin">മലയാളത്തിൽ</span>
+  <p class="word">teach<span class="up">up</span></p>
+  <img class="teacher" src="../brochure/img/cut-teacher.png" alt="" />
+  <p class="word word--line">teach<span class="up">up</span></p>
+  <img class="obj obj--cap" src="../brochure/img/cut-cap.png" alt="" />
+  <img class="obj obj--plane" src="../brochure/img/cut-plane.png" alt="" />
+  <img class="obj obj--chalk" src="../brochure/img/cut-chalk.png" alt="" />
+  <div class="copy">
+    <h1>ഓൺലൈനായി പഠിപ്പിക്കാം, <em>ദിവസവും AI ഉപയോഗിക്കാം</em>, ആദ്യ വിദ്യാർത്ഥികളെ കണ്ടെത്താം.</h1>
+    <div class="facts">
+      <div><b>58</b>വീഡിയോ ക്ലാസുകൾ</div>
+      <div><b>146</b>പ്രാക്ടീസ് ആക്ടിവിറ്റികൾ</div>
+      <div><b>₹0</b>ജോബ് ബോർഡ്</div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · Apps you'll learn -->
+<section class="post p2">
+  <img class="logo" src="../assets/img/logo-white.png" alt="" style="filter: brightness(0) saturate(100%) invert(9%) sepia(36%) saturate(2700%) hue-rotate(228deg);" />
+  <span class="pin">22 ആപ്പുകൾ</span>
+  <p class="kicker" style="margin-top:56px">Online Teaching and AI Tools</p>
+  <h2>നിങ്ങൾ പഠിക്കുന്ന <span>ആപ്പുകൾ</span></h2>
+  <div class="grid">
+    <div class="tile"><img src="../assets/img/logos/meet.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/chatgpt.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/canva.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/gemini.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/drive.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/notebooklm-icon.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/docs.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/forms.png" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/sheets.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/slides.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/classroom.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/whatsapp.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/calendar.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/elevenlabs-icon.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/mentimeter.png" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/chrome.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/keep.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/lens.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/linkedin.svg" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/kite.png" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/swayam.png" alt="" /></div>
+    <div class="tile"><img src="../assets/img/logos/epathshala.png" alt="" /></div>
+    <div class="tile" style="font:700 22px/1.25 var(--ml);color:var(--muted);text-align:center;padding:14px">Gamma, Testmoz<br />&amp; more</div>
+    <div class="tile tile--more"><div>22<small>ആപ്പുകൾ</small></div></div>
+  </div>
+  <p class="note">ഓരോ ആപ്പും കമ്പ്യൂട്ടറിലും ഫോണിലും <b>മലയാളത്തിൽ</b>, പടിപടിയായി സ്ക്രീനിൽ കാണിച്ചു തരുന്നു.</p>
+  <div class="handle"><span>teachup.in</span><span>Logos belong to their owners</span></div>
+</section>
+
+<!-- 3 · Price + how to join -->
+<section class="post p3">
+  <img class="phone" src="../brochure/img/cut-phone.png" alt="" />
+  <span class="logopill"><img class="logo" src="../assets/img/logo-white.png" alt="" /></span>
+  <p class="kicker">എങ്ങനെ ചേരാം</p>
+  <p class="price"><small>₹</small>1,499</p>
+  <p class="once">ഒറ്റത്തവണ പേയ്മെന്റ്, ഫുൾ ആക്സസ്. സബ്സ്ക്രിപ്ഷൻ ഇല്ല.</p>
+  <div class="gets">
+    <div><b>14 മണിക്കൂർ</b>58 വീഡിയോകൾ, മലയാളത്തിൽ</div>
+    <div><b>146</b>Practice Lab ആക്ടിവിറ്റികൾ</div>
+    <div><b>Mobile + PC</b>മൊബൈൽ, കമ്പ്യൂട്ടർ പാഠങ്ങൾ</div>
+    <div><b>₹0</b>TeachUp Jobs, അധ്യാപകർക്ക് സൗജന്യം</div>
+  </div>
+  <div class="join">
+    <div class="a">എൻറോൾ ചെയ്യാൻ: Link in bio <small>↗</small></div>
+    <div class="b">WhatsApp-ൽ ചോദിക്കാം <small>+91 81293 10715</small></div>
+  </div>
+  <p class="fine">സ്കില്ലുകൾ പഠിപ്പിക്കുന്നു. വരുമാനമോ ജോലിയോ ഉറപ്പു നൽകുന്നില്ല.</p>
+</section>
+
+</body>
+</html>
