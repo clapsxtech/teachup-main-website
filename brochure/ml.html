@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8" />
+<title>TeachUp by Skillvard | കോഴ്സ് ബ്രോഷർ</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Chettan+2:wght@500;600;700;800&family=Anek+Malayalam:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="brochure.css" />
+<style>
+/* Malayalam: Anek Malayalam for headings and text; the brand word and price stay in Baloo */
+:root { --head: "Anek Malayalam", sans-serif; --body: "Anek Malayalam", sans-serif; }
+.cover__word, .price, .rows .n, .stages li::before, .facts b, .tutor span { font-family: "Baloo Chettan 2", sans-serif; }
+h1, h2, h3, .say { font-weight: 700; }
+body { line-height: 1.55; }
+h1, h2, h3 { line-height: 1.15; }
+.kicker, .grp h3 { letter-spacing: .03em; }
+.big { font-size: 38px; }
+.cover h1 { font-size: 31px; line-height: 1.12; }
+.facts div { font-size: 11px; }
+.say { font-size: 25px; line-height: 1.18; margin-bottom: 18px; }
+.who img { height: 100px; }
+.kicker { text-transform: none; }
+.who h3 { font-size: 17px; }
+.who p { font-size: 11px; line-height: 1.45; }
+.tool h3 { font-size: 17.5px; }
+.tool { margin-bottom: 10px; }
+.tool img { width: 100px; height: 100px; }
+.tool { grid-template-columns: 100px 1fr; }
+.tool p { font-size: 11px; line-height: 1.5; }
+.stages h3 { font-size: 21px; }
+.stages p { font-size: 11.5px; line-height: 1.5; }
+.stages li { min-height: 100px; padding-top: 11px; padding-bottom: 11px; }
+.rows p { font-size: 10.5px; line-height: 1.35; }
+.rows li { padding: 4px 0; }
+.tutor { font-size: 11.5px; }
+.blue h2 { font-size: 20px; margin-top: 18px; }
+.ticks li { font-size: 12px; line-height: 1.45; }
+.gets div { font-size: 11px; }
+.faq h3 { font-size: 13px; }
+.faq p { font-size: 11px; line-height: 1.45; }
+.faq div { padding: 9px 14px; }
+.faq { gap: 8px; }
+.btn { font-size: 14px; }
+.btn--ghost { font-size: 13px; }
+</style>
+</head>
+<body>
+
+<!-- 1 · Cover -->
+<section class="pg cover">
+  <img class="cover__logo" src="../assets/img/logo-white.png" alt="TeachUp by Skillvard" />
+  <span class="cover__tag"><b>മലയാളത്തിൽ</b></span>
+  <p class="cover__word">teach<span class="up">up</span></p>
+  <img class="cover__teacher" src="img/cut-teacher.png" alt="" />
+  <p class="cover__word cover__word--line">teach<span class="up">up</span></p>
+  <img class="obj obj--cap" src="img/cut-cap.png" alt="" />
+  <img class="obj obj--plane" src="img/cut-plane.png" alt="" />
+  <img class="obj obj--chalk" src="img/cut-chalk.png" alt="" />
+  <div class="cover__copy">
+    <h1>ഓൺലൈനായി പഠിപ്പിക്കാം, <em>ദിവസവും AI ഉപയോഗിക്കാം</em>, ആദ്യ വിദ്യാർത്ഥികളെ കണ്ടെത്താം.</h1>
+    <div class="facts">
+      <div><b>58</b>വീഡിയോ ക്ലാസുകൾ</div>
+      <div><b>146</b>പ്രാക്ടീസ് ആക്ടിവിറ്റികൾ</div>
+      <div><b>₹0</b>ജോബ് ബോർഡ് ഉപയോഗിക്കാൻ</div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 · Statement + who it's for -->
+<section class="pg paper">
+  <p class="kicker">എന്തുകൊണ്ട് TeachUp</p>
+  <p class="say">പഠിപ്പിക്കാൻ നിങ്ങൾക്ക് ഇപ്പോഴേ അറിയാം. <span class="m">അത്</span> <span class="hl">ഓൺലൈനായി</span> <span class="m">ചെയ്യാനും,</span> <span class="hl">ദിവസവും AI</span> <span class="m">ഉപയോഗിക്കാനും,</span> <span class="hl-o">ആദ്യ വിദ്യാർത്ഥികളെ കണ്ടെത്താനും</span> <span class="m">TeachUp പഠിപ്പിക്കും.</span></p>
+  <p class="kicker" style="margin-bottom:10px">കേരളത്തിലെ അധ്യാപകർക്കായി</p>
+  <div class="who">
+    <div><img src="img/aud-teacher.jpg" alt="" /><h3>സ്കൂൾ അധ്യാപകർ</h3><p>ക്ലാസുകൾ ഓൺലൈനാക്കുന്നവർ, ഡിജിറ്റൽ സ്കില്ലുകൾ മെച്ചപ്പെടുത്താൻ ആഗ്രഹിക്കുന്നവർ.</p></div>
+    <div><img src="img/aud-bed.jpg" alt="" /><h3>B.Ed, TTC കഴിഞ്ഞവർ</h3><p>അധ്യാപന ജീവിതം തുടങ്ങുന്നവർ, ഒരു മോഡേൺ മുൻതൂക്കം വേണ്ടവർ.</p></div>
+    <div><img src="img/aud-home.jpg" alt="" /><h3>വീട്ടമ്മമാർ</h3><p>വീട്ടിലിരുന്ന്, സ്വന്തം സമയത്ത് അധ്യാപനം വീണ്ടും തുടങ്ങാൻ.</p></div>
+    <div><img src="img/aud-tutor.jpg" alt="" /><h3>ഹോം ട്യൂട്ടർമാർ</h3><p>കൂടുതൽ വിദ്യാർത്ഥികളും ഒരു പ്രൊഫഷണൽ ഓൺലൈൻ സാന്നിധ്യവും വേണ്ടവർ.</p></div>
+  </div>
+  <div class="folio"><span>teachup.in</span><span>2 / 8</span></div>
+</section>
+
+<!-- 3 · Three tools -->
+<section class="pg">
+  <p class="kicker">നിങ്ങൾക്ക് ലഭിക്കുന്നത്</p>
+  <h2 class="big">മൂന്ന് ടൂളുകൾ. ആദ്യ വിദ്യാർത്ഥികളിലേക്ക് ഒരു വഴി.</h2>
+  <a class="tool tool--blue" href="https://learn.skillvard.com/affliates#/course/teachup-online-teaching-ai-tools-malayalam">
+    <img src="img/course.jpg" alt="" />
+    <div><p class="kicker">കോഴ്സ് · ₹1,499</p><h3>Online Teaching and AI Tools</h3><p>10 സെക്ഷനുകൾ, 25 മൊഡ്യൂളുകൾ, 58 സ്ക്രീൻ-ഡെമോ വീഡിയോകൾ, ഏകദേശം 14 മണിക്കൂർ. കമ്പ്യൂട്ടറിലും മൊബൈലിലും, മലയാളത്തിൽ.</p><span class="go">എൻറോൾ ചെയ്യാം →</span></div>
+  </a>
+  <a class="tool tool--orange" href="https://labs.teachup.in/#">
+    <img src="img/lab.jpg" alt="" />
+    <div><p class="kicker">Practice Lab</p><h3>സ്വയം ചെയ്തു നോക്കാൻ 146 ആക്ടിവിറ്റികൾ</h3><p>Meet കോളിലേക്ക് വിദ്യാർത്ഥികളെ പ്രവേശിപ്പിക്കുക, Forms ക്വിസ് ഉണ്ടാക്കുക പോലുള്ള ചെറിയ ടാസ്കുകൾ. പൂർത്തിയാക്കിയവ ലാബ് ട്രാക്ക് ചെയ്യും.</p><span class="go">ലാബ് തുറക്കാം →</span></div>
+  </a>
+  <a class="tool tool--white" href="https://jobs.teachup.in/">
+    <img src="img/jobs.jpg" alt="" />
+    <div><p class="kicker">TeachUp Jobs · സൗജന്യം</p><h3>കേരളത്തിലെ ഓൺലൈൻ ടീച്ചിംഗ് ജോലികൾ</h3><p>AI ഉപയോഗിച്ച് പരിശോധിച്ച, ആവർത്തനം ഒഴിവാക്കിയ ഒഴിവുകൾ. വിഷയം, ക്ലാസ്, സിലബസ്, ശമ്പളം, ജോലി തരം എന്നിവ വെച്ച് ഫിൽട്ടർ ചെയ്യാം.</p><span class="go">ജോലികൾ കാണാം →</span></div>
+  </a>
+  <div class="folio"><span>teachup.in</span><span>3 / 8</span></div>
+</section>
+
+<!-- 4 · Four stages -->
+<section class="pg navy">
+  <p class="kicker">എങ്ങനെ പ്രവർത്തിക്കുന്നു</p>
+  <h2 class="big">നാല് ഘട്ടങ്ങൾ, ഒന്നിനു പിറകെ ഒന്ന്</h2>
+  <ol class="stages">
+    <li><p class="kicker">സ്കില്ലുകൾ</p><h3>ആത്മവിശ്വാസത്തോടെ ഓൺലൈനായി പഠിപ്പിക്കാം</h3><p>Google Meet, Canva, Drive, Docs, Forms, PDF, WhatsApp, ക്ലാസ്റൂം മാനേജ്മെന്റ്, പ്രൊഡക്ടിവിറ്റി.</p></li>
+    <li><p class="kicker">AI</p><h3>AI ഉപയോഗിച്ച് വേഗത്തിൽ ജോലി ചെയ്യാം</h3><p>Prompting, ChatGPT, Workspace-ലെ Gemini, NotebookLM, AI പ്രസന്റേഷനുകൾ, വോയ്സും വീഡിയോയും, അഞ്ച് പ്രായോഗിക പ്രോജക്ടുകൾ.</p></li>
+    <li><p class="kicker">ഐഡന്റിറ്റി</p><h3>പ്രൊഫഷണലായി സ്വയം അവതരിപ്പിക്കാം</h3><p>AI ഉപയോഗിച്ച് ടീച്ചർ CV, LinkedIn പ്രൊഫൈൽ, ജോലി തിരയൽ, AI സഹായത്തോടെ അപേക്ഷ, ഇന്റർവ്യൂ പരിശീലനം.</p></li>
+    <li><p class="kicker" style="color:var(--orange)">വിദ്യാർത്ഥികൾ</p><h3>വിദ്യാർത്ഥികളെ നേടിത്തുടങ്ങാം</h3><p>ഒരു niche തിരഞ്ഞെടുക്കുക, ട്യൂട്ടർ പ്രൊഫൈലും പേഴ്സണൽ വെബ്സൈറ്റും ഉണ്ടാക്കുക, ആദ്യ വിദ്യാർത്ഥികളിലേക്ക് എത്തുക.</p><p class="bonus">ബോണസ്: AI ഉപയോഗിച്ച് സ്വന്തം ഓൺലൈൻ കോഴ്സ് പ്ലാൻ ചെയ്യാം.</p></li>
+  </ol>
+  <div class="folio"><span>teachup.in</span><span>4 / 8</span></div>
+</section>
+
+<!-- 5 · Apps -->
+<section class="pg paper">
+  <p class="kicker">22 ആപ്പുകൾ, മലയാളത്തിൽ</p>
+  <h2 class="big">നിങ്ങൾ പഠിക്കുന്ന ആപ്പുകൾ</h2>
+  <div class="groups">
+    <div class="grp"><h3>ഓൺലൈനായി പഠിപ്പിക്കാൻ</h3><ul>
+      <li><img src="../assets/img/logos/meet.svg" alt="" />Google Meet</li><li><img src="../assets/img/logos/canva.svg" alt="" />Canva</li><li><img src="../assets/img/logos/drive.svg" alt="" />Drive</li><li><img src="../assets/img/logos/docs.svg" alt="" />Docs</li><li><img src="../assets/img/logos/forms.png" alt="" />Forms</li><li><img src="../assets/img/logos/sheets.svg" alt="" />Sheets</li><li><img src="../assets/img/logos/slides.svg" alt="" />Slides</li></ul></div>
+    <div class="grp"><h3>AI-യോടൊപ്പം</h3><ul>
+      <li><img src="../assets/img/logos/chatgpt.svg" alt="" />ChatGPT</li><li><img src="../assets/img/logos/gemini.svg" alt="" />Gemini</li><li><img src="../assets/img/logos/notebooklm-icon.svg" alt="" />NotebookLM</li><li><img src="../assets/img/logos/elevenlabs-icon.svg" alt="" />ElevenLabs</li></ul></div>
+    <div class="grp"><h3>ക്ലാസ്റൂം നടത്താൻ</h3><ul>
+      <li><img src="../assets/img/logos/classroom.svg" alt="" />Classroom</li><li><img src="../assets/img/logos/calendar.svg" alt="" />Calendar</li><li><img src="../assets/img/logos/whatsapp.svg" alt="" />WhatsApp</li><li><img src="../assets/img/logos/mentimeter.png" alt="" />Mentimeter</li></ul></div>
+    <div class="grp"><h3>ഫോണിൽ നിന്ന് ജോലി ചെയ്യാൻ</h3><ul>
+      <li><img src="../assets/img/logos/chrome.svg" alt="" />Chrome</li><li><img src="../assets/img/logos/keep.svg" alt="" />Keep</li><li><img src="../assets/img/logos/lens.svg" alt="" />Lens</li></ul></div>
+    <div class="grp"><h3>സർക്കാർ റിസോഴ്സുകൾ</h3><ul>
+      <li><img src="../assets/img/logos/kite.png" alt="" />KITE</li><li><img src="../assets/img/logos/swayam.png" alt="" />SWAYAM</li><li><img src="../assets/img/logos/epathshala.png" alt="" />ePathshala</li></ul></div>
+    <div class="grp"><h3>പ്രൊഫഷണൽ പ്രൊഫൈൽ</h3><ul>
+      <li><img src="../assets/img/logos/linkedin.svg" alt="" />LinkedIn</li></ul></div>
+  </div>
+  <p class="more">AI പ്രസന്റേഷനുകൾക്ക് Gamma, ഓൺലൈൻ ടെസ്റ്റുകൾക്ക് Testmoz എന്നിവയും മറ്റു പലതും. ഓരോ ആപ്പും കമ്പ്യൂട്ടറിലും ഫോണിലും പടിപടിയായി സ്ക്രീനിൽ കാണിച്ചു തരുന്നു.</p>
+  <div class="folio"><span>ലോഗോകൾ അവയുടെ ഉടമകളുടേതാണ്</span><span>5 / 8</span></div>
+</section>
+
+<!-- 6 · Curriculum -->
+<section class="pg">
+  <p class="kicker">കോഴ്സ്, സെക്ഷൻ തിരിച്ച്</p>
+  <h2 class="big" style="font-size:30px;margin:6px 0 8px">ഓരോ സെക്ഷനിലും എന്തെല്ലാം</h2>
+  <ol class="rows">
+    <li><span class="n">01</span><div><h3>Get Ready to Teach Online</h3><p>Meet, Canva, മൊബൈലിൽ PDF, Drive, Docs, Forms</p></div><span class="d">4 h 59 m</span></li>
+    <li><span class="n">02</span><div><h3>Become an AI-Powered Teacher</h3><p>Prompting, ChatGPT, Gemini, AI വോയ്സും വീഡിയോയും, NotebookLM</p></div><span class="d">3 h 26 m</span></li>
+    <li><span class="n">03</span><div><h3>Create Better Teaching Content</h3><p>AI ഉപയോഗിച്ച് പ്രസന്റേഷൻ, വർക്ക്ഷീറ്റ്, ക്വിസ്, വീഡിയോ</p></div><span class="d">40 m</span></li>
+    <li><span class="n">04</span><div><h3>Run Your Online Classroom</h3><p>ക്ലാസ് മാനേജ്മെന്റ്, WhatsApp, ഇന്ററാക്ടീവ് ടീച്ചിംഗ്</p></div><span class="d">1 h 12 m</span></li>
+    <li><span class="n">05</span><div><h3>Teacher Productivity</h3><p>മൊബൈൽ പ്രൊഡക്ടിവിറ്റി, ബ്രൗസർ സ്കില്ലുകൾ, ഫയൽ മാനേജ്മെന്റ്</p></div><span class="d">33 m</span></li>
+    <li><span class="n">06</span><div><h3>Government Resources</h3><p>KITE, Samagra, ePathshala, NCERT, SWAYAM</p></div><span class="d">20 m</span></li>
+    <li><span class="n">07</span><div><h3>Build Your Professional Identity</h3><p>AI ഉപയോഗിച്ച് ടീച്ചർ CV, LinkedIn പ്രൊഫൈൽ</p></div><span class="d">1 h 29 m</span></li>
+    <li><span class="n">08</span><div><h3>Find Teaching Opportunities</h3><p>ജോലി തിരയൽ, AI ഉപയോഗിച്ച് അപേക്ഷയും ഇന്റർവ്യൂ പരിശീലനവും</p></div><span class="d">42 m</span></li>
+    <li><span class="n">09</span><div><h3>Start Teaching and Get Students</h3><p>Niche, ട്യൂട്ടർ പ്രൊഫൈൽ, പേഴ്സണൽ വെബ്സൈറ്റ്</p></div><span class="d">44 m</span></li>
+    <li class="bonus"><span class="n">10</span><div><h3>Build Your First Online Course</h3><p>AI ഉപയോഗിച്ച് സ്വന്തം കോഴ്സ് പ്ലാൻ ചെയ്യാം</p></div><span class="d">ബോണസ്</span></li>
+  </ol>
+  <div class="tutor"><span>SP</span><p><b>പഠിപ്പിക്കുന്നത് ഷിബിൽ പി, AI Educator.</b> ഓരോ പാഠവും ക്യാമറയ്ക്ക് മുന്നിൽ മലയാളത്തിൽ വിശദീകരിക്കുന്നു. സാങ്കേതിക വാക്കുകൾ ഇംഗ്ലീഷിൽ തന്നെ.</p></div>
+  <div class="folio"><span>പൂർണ്ണ വിവരങ്ങൾ: skillvard.com/teachup</span><span>6 / 8</span></div>
+</section>
+
+<!-- 7 · Price -->
+<section class="pg blue">
+  <img class="price-phone" src="img/cut-phone.png" alt="" />
+  <p class="kicker">ഒറ്റത്തവണ പേയ്മെന്റ്, ഫുൾ ആക്സസ്</p>
+  <p class="price"><small>₹</small>1,499</p>
+  <p class="once">ഒരിക്കൽ മാത്രം അടച്ചാൽ മതി. സബ്സ്ക്രിപ്ഷൻ ഇല്ല.</p>
+  <h2>കോഴ്സ് കഴിയുമ്പോൾ നിങ്ങൾക്ക് കഴിയേണ്ടത്</h2>
+  <ul class="ticks">
+    <li>പ്രൊഫഷണലായി ഓൺലൈൻ ക്ലാസുകൾ നടത്താനും മാനേജ് ചെയ്യാനും</li>
+    <li>Canva-യിൽ പഠന സാമഗ്രികൾ ഉണ്ടാക്കാനും, ഓൺലൈൻ ടെസ്റ്റുകൾ ഉൾപ്പെടെ Google Workspace-ൽ ജോലി ക്രമീകരിക്കാനും</li>
+    <li>ലെസൺ പ്ലാൻ, ക്വിസ്, നോട്ട്സ് എന്നിവയ്ക്ക് AI ഉപയോഗിക്കാൻ</li>
+    <li>AI ഉപയോഗിച്ചുണ്ടാക്കിയ CV, LinkedIn പ്രൊഫൈൽ, ട്യൂട്ടർ വെബ്സൈറ്റ് എന്നിവയിലൂടെ സ്വയം അവതരിപ്പിക്കാൻ</li>
+    <li>ജോലി തിരയാനും, AI സഹായത്തോടെ അപേക്ഷിക്കാനും, ഇന്റർവ്യൂവിന് തയ്യാറെടുക്കാനും</li>
+    <li>ഒരു niche തിരഞ്ഞെടുത്ത് വിദ്യാർത്ഥികളെ നേടിത്തുടങ്ങാൻ</li>
+  </ul>
+  <div class="gets">
+    <div>58 വീഡിയോകൾ, ഏകദേശം 14 മണിക്കൂർ</div>
+    <div>കമ്പ്യൂട്ടർ, മൊബൈൽ പാഠങ്ങൾ</div>
+    <div>സ്ലൈഡുകളും PDF നോട്ട്സും</div>
+    <div>ബോണസ്: സ്വന്തം കോഴ്സ് ഉണ്ടാക്കാം</div>
+  </div>
+  <div class="folio"><span>teachup.in</span><span>7 / 8</span></div>
+</section>
+
+<!-- 8 · FAQ + next steps -->
+<section class="pg navy">
+  <img class="endlogo" src="../assets/img/logo-white.png" alt="TeachUp by Skillvard" />
+  <p class="kicker">പെട്ടെന്നുള്ള മറുപടികൾ</p>
+  <div class="faq">
+    <div><h3>ശരിക്കും മലയാളത്തിലാണോ?</h3><p>അതെ. എല്ലാ പാഠങ്ങളും മലയാളത്തിലാണ്. ആപ്പുകളിൽ തിരിച്ചറിയാൻ സാങ്കേതിക വാക്കുകൾ ഇംഗ്ലീഷിൽ തന്നെയുണ്ട്.</p></div>
+    <div><h3>കമ്പ്യൂട്ടർ വേണോ?</h3><p>വേണ്ട. മിക്ക പാഠങ്ങൾക്കും കമ്പ്യൂട്ടർ, മൊബൈൽ പതിപ്പുകളുണ്ട്. തുടങ്ങാൻ ഒരു ഫോൺ മതി.</p></div>
+    <div><h3>ടെക്നോളജി അത്ര പരിചയമില്ല.</h3><p>സാങ്കേതിക പരിജ്ഞാനം ആവശ്യമില്ല. ഓരോ സ്ക്രീൻ ഡെമോയും വീഡിയോയ്ക്കൊപ്പം ചെയ്തു നോക്കാം, പിന്നെ Practice Lab-ൽ സ്വയം പരിശീലിക്കാം.</p></div>
+    <div><h3>ജോലിയോ വിദ്യാർത്ഥികളെയോ ഉറപ്പാണോ?</h3><p>സ്കില്ലുകളും, ജോലിയും വിദ്യാർത്ഥികളെയും എങ്ങനെ കണ്ടെത്താമെന്നും പഠിപ്പിക്കും. വരുമാനമോ ജോലിയോ ഉറപ്പു നൽകുന്നില്ല.</p></div>
+  </div>
+  <a class="btn btn--blue" href="https://learn.skillvard.com/affliates#/course/teachup-online-teaching-ai-tools-malayalam">ഇപ്പോൾ എൻറോൾ ചെയ്യാം <small>₹1,499 →</small></a>
+  <a class="btn btn--wa" href="https://wa.me/918129310715">WhatsApp-ൽ ചോദിക്കാം <small>+91 81293 10715</small></a>
+  <div class="links2">
+    <a class="btn btn--ghost" href="https://jobs.teachup.in/">ജോലികൾ കാണാം →</a>
+    <a class="btn btn--ghost" href="https://skillvard.com/teachup">കൂടുതൽ വിവരങ്ങൾ →</a>
+  </div>
+  <a class="btn btn--ghost" href="https://labs.teachup.in/#">Practice Lab പരീക്ഷിക്കാം <small>146 ആക്ടിവിറ്റികൾ →</small></a>
+  <p class="fine">TeachUp Jobs അധ്യാപകർക്ക് സൗജന്യമാണ്. ജോലി ലഭിക്കാൻ ആർക്കും പണം നൽകരുത്. ആപ്പുകളുടെ പേരുകളും ലോഗോകളും അവയുടെ ഉടമകളുടേതാണ്. © Skillvard · teachup.in</p>
+</section>
+
+</body>
+</html>
