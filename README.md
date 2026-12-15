@@ -17,5 +17,5 @@ this page: email, phone, coupon, then Razorpay. After paying, "Open your course"
 the course. A coupon in this page's address (`teachup.in/?coupon=CODE`) is applied, and so is an affiliate's `?ref=`.
 
 It needs, on the LMS: `teachup.in` under Settings → Payments → Sell on your own website, and in Razorpay, `teachup.in`
-under Account & Settings → Website and app details. Until then (or if the script can't load) the buttons simply open
+under Account & Settings → Website and app settings → Business website detail. Until then (or if the script can't load) the buttons simply open
 the LMS checkout. Any other link to `learn.skillvard.com/course/<slug>?buy=1` on this page behaves the same way.
