@@ -5,6 +5,8 @@ Static landing page for TeachUp by Skillvard. No build step: open `index.html` o
 - `index.html` — page markup
 - `assets/css/style.css` — styles
 - `assets/js/main.js` — nav, scroll reveals, counters, parallax
+- `assets/js/lang.js` — the English / മലയാളം switch (see below)
+- `assets/fonts/` — Anek Malayalam (OFL), used for every Malayalam letter on the page
 - `assets/img/` — TeachUp logo, favicon, share image and AI-generated photos
 
 Outbound links: course `learn.skillvard.com`, course details `skillvard.com/teachup`, jobs `jobs.teachup.in`, practice lab `labs.teachup.in`.
@@ -19,3 +21,21 @@ the course. A coupon in this page's address (`teachup.in/?coupon=CODE`) is appli
 It needs, on the LMS: `teachup.in` under Settings → Payments → Sell on your own website, and in Razorpay, `teachup.in`
 under Account & Settings → Website and app settings → Business website detail. Until then (or if the script can't load) the buttons simply open
 the LMS checkout. Any other link to `learn.skillvard.com/course/<slug>?buy=1` on this page behaves the same way.
+
+## English and Malayalam
+
+The button in the top bar switches the page between English and Malayalam. The Malayalam is a mix, as teachers
+speak it: Malayalam sentences, with app names and tech words left in English (the wording follows the Malayalam
+brochure). The choice is remembered on the device; `teachup.in/?lang=ml` (or `?lang=en`) opens a language directly,
+which suits Malayalam ads. Phones set to Malayalam start in Malayalam.
+
+Each translated element carries its Malayalam in a `data-ml` attribute, next to the English it replaces:
+
+```html
+<h3 data-ml="സ്കൂൾ അധ്യാപകർ">School teachers</h3>
+```
+
+To change a line, edit both. A new element that needs Malayalam gets its own `data-ml`; anything without one stays
+the same in both languages. Malayalam letters are always drawn in Anek Malayalam (`assets/fonts/`), English letters
+keep Baloo Chettan 2 and Plus Jakarta Sans.
+

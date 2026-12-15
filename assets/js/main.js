@@ -16,10 +16,12 @@
   burger.addEventListener("click", () => setMenu(menu.hidden));
   menu.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
 
-  // Split the statement into words so each can light up
+  // Split the statement into words so each can light up (again after a language switch: lang.js)
   const say = document.querySelector("[data-words]");
   const sayBits = [];
-  if (say) {
+  const splitSay = () => {
+    sayBits.length = 0;
+    if (!say) return;
     [...say.childNodes].forEach((node) => {
       if (node.nodeType === 3) {
         const frag = document.createDocumentFragment();
@@ -31,7 +33,8 @@
         node.replaceWith(frag);
       } else if (node.classList && node.classList.contains("pic")) sayBits.push(node);
     });
-  }
+  };
+  splitSay();
 
   const hero = document.querySelector(".hero");
   const objs = [...document.querySelectorAll(".obj")];
@@ -86,6 +89,7 @@
     hero.addEventListener("pointermove", (e) => { mx = e.clientX / innerWidth - 0.5; my = e.clientY / innerHeight - 0.5; request(); });
   }
   addEventListener("load", () => { sizeHS(); request(); });
+  document.addEventListener("langchange", () => { splitSay(); sizeHS(); request(); });
   sizeHS(); frame();
 
   // Halftone portraits reveal colour from the pointer; on touch, when centred
