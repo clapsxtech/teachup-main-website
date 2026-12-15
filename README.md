@@ -5,7 +5,7 @@ Static landing page for TeachUp by Skillvard. No build step: open `index.html` o
 - `index.html` — page markup
 - `assets/css/style.css` — styles
 - `assets/js/main.js` — nav, scroll reveals, counters, parallax
-- `assets/js/lang.js` — the English / മലയാളം switch (see below)
+- `assets/js/lang.js` — the മലയാളം / English switch (see below)
 - `assets/fonts/` — Anek Malayalam (OFL), used for every Malayalam letter on the page
 - `assets/img/` — TeachUp logo, favicon, share image and AI-generated photos
 
@@ -22,23 +22,22 @@ It needs, on the LMS: `teachup.in` under Settings → Payments → Sell on your 
 under Account & Settings → Website and app settings → Business website detail. Until then (or if the script can't load) the buttons simply open
 the LMS checkout. Any other link to `learn.skillvard.com/course/<slug>?buy=1` on this page behaves the same way.
 
-## English and Malayalam
+## Malayalam and English
 
-The button in the top bar switches the page between English and Malayalam. The Malayalam is a mix, as teachers
-speak it: Malayalam sentences, with app names and tech words left in English (the wording follows the Malayalam
-brochure). The choice is remembered on the device; `teachup.in/?lang=ml` (or `?lang=en`) opens a language directly,
-which suits Malayalam ads. Phones set to Malayalam start in Malayalam.
+The page is in Malayalam by default; the button in the top bar switches it to English and back. The Malayalam is a
+mix, as teachers speak it: Malayalam sentences, with app names and tech words left in English (the wording follows the
+Malayalam brochure). Every visitor starts in Malayalam; one who picks English keeps it on that device.
+`teachup.in/?lang=en` (or `?lang=ml`) opens a language directly, which suits English or Malayalam ads.
 
-Each translated element carries its Malayalam in a `data-ml` attribute, next to the English it replaces:
+The Malayalam is the page's own text, and each translated element carries its English in a `data-en` attribute:
 
 ```html
-<h3 data-ml="സ്കൂൾ അധ്യാപകർ">School teachers</h3>
+<h3 data-en="School teachers">സ്കൂൾ അധ്യാപകർ</h3>
 ```
 
-To change a line, edit both. A new element that needs Malayalam gets its own `data-ml`; anything without one stays
-the same in both languages. Malayalam letters are always drawn in Anek Malayalam (`assets/fonts/`), English letters
-keep Baloo Chettan 2 and Plus Jakarta Sans.
-
+To change a line, edit both. A new element that needs English gets its own `data-en`; anything without one stays
+the same in both languages. The tab title for each language is in `assets/js/lang.js`. Malayalam letters are always
+drawn in Anek Malayalam (`assets/fonts/`), English letters keep Baloo Chettan 2 and Plus Jakarta Sans.
 
 ## Course introduction video
 
