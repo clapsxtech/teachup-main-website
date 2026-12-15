@@ -122,6 +122,21 @@
   }), { root: deck, threshold: 0.6 });
   document.querySelectorAll(".st").forEach((s) => deckObserver.observe(s));
 
+  // Course introduction: the poster becomes YouTube's player only when pressed, so the page loads nothing from YouTube
+  // before that. Without JavaScript (or with Ctrl/Cmd-click) the link simply opens the video on YouTube.
+  document.querySelectorAll("[data-yt]").forEach((a) => a.addEventListener("click", (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    e.preventDefault();
+    const f = document.createElement("iframe");
+    f.src = `https://www.youtube-nocookie.com/embed/${a.dataset.yt}?autoplay=1&rel=0&playsinline=1`;
+    f.title = a.textContent.trim();
+    f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    f.allowFullscreen = true;
+    f.referrerPolicy = "strict-origin-when-cross-origin";
+    a.replaceWith(f);
+    f.focus();
+  }));
+
   // One FAQ open at a time
   const faqs = document.querySelectorAll(".faq__list details");
   faqs.forEach((d) => d.addEventListener("toggle", () => { if (d.open) faqs.forEach((o) => { if (o !== d) o.open = false; }); }));

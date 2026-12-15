@@ -120,6 +120,23 @@ h1, h2, h3 { font-family: var(--head); font-weight: 700; line-height: 1.02; text
 .pic img { width: 100%; height: 100%; object-fit: cover; }
 .pic--blue { outline: 3px solid var(--blue); }
 
+/* Course introduction video: poster + play button, swapped for YouTube's player on press (main.js) */
+.intro { position: relative; padding: clamp(70px, 9vw, 130px) 0; background: var(--navy); color: #fff; overflow: hidden; isolation: isolate; }
+.intro::before { content: ""; position: absolute; z-index: -1; width: 80vw; height: 80vw; left: 10vw; top: 18%; border-radius: 50%; background: radial-gradient(circle, rgba(33,96,255,.35), transparent 62%); }
+.intro__head { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 48px; align-items: end; margin-bottom: 48px; }
+.intro__tag { font-weight: 700; color: var(--sky); margin-bottom: 14px; }
+.intro__sub { font-size: 18px; color: rgba(255,255,255,.75); max-width: 26em; }
+.intro__video { position: relative; }
+.intro__video::after { content: ""; position: absolute; right: -18px; top: -18px; width: 72px; height: 72px; border: 7px solid var(--orange); border-left: 0; border-bottom: 0; border-top-right-radius: 26px; pointer-events: none; }
+.intro__play, .intro__video iframe { display: block; position: relative; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; border-radius: 32px; overflow: hidden; background: #000; box-shadow: 0 50px 90px -40px rgba(0,0,0,.7); }
+.intro__play img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
+/* The play button sits in the thumbnail's gap between its title and the face (move it if the thumbnail changes) */
+.intro__btn { --s: clamp(44px, 8.4vw, 104px); position: absolute; left: 48%; top: 40%; translate: -50% -50%; width: var(--s); height: var(--s); border-radius: 50%; display: grid; place-items: center; background: var(--blue); color: #fff; box-shadow: 0 0 0 calc(var(--s) * .1) rgba(33,96,255,.3), 0 20px 40px -10px rgba(0,0,0,.5); transition: transform .4s var(--ease), box-shadow .4s; }
+.intro__btn svg { width: 42%; height: 42%; margin-left: 6%; fill: currentColor; }
+.intro__play:hover img { transform: scale(1.03); }
+.intro__play:hover .intro__btn, .intro__play:focus-visible .intro__btn { transform: scale(1.08); box-shadow: 0 0 0 calc(var(--s) * .16) rgba(33,96,255,.35), 0 20px 40px -10px rgba(0,0,0,.5); }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
 /* Pinned sideways scroll */
 .hs { --n: 4; height: calc(var(--n) * 100vh); background: var(--paper); }
 .hs__pin { position: sticky; top: 0; height: 100vh; overflow: hidden; display: flex; align-items: center; }
@@ -339,6 +356,14 @@ html[lang="ml"] .faq__list summary { line-height: 1.45; }
   .tape__track span { font-size: 30px; gap: 36px; padding: 0 18px; }
   .say { padding: 90px 0; }
   .say__text { font-size: clamp(30px, 8.4vw, 48px); }
+
+  /* Course introduction video */
+  .intro { padding: 72px 0; }
+  .intro__head { grid-template-columns: minmax(0, 1fr); gap: 14px; margin-bottom: 30px; }
+  .intro__head .big { font-size: clamp(36px, 10vw, 56px); }
+  .intro__sub { font-size: 16px; }
+  .intro__play, .intro__video iframe { border-radius: 20px; }
+  .intro__video::after { right: -9px; top: -9px; width: 44px; height: 44px; border-width: 5px; border-top-right-radius: 16px; }
 
   /* Products: cards stack on top of each other as you scroll */
   .hs { height: auto !important; padding: 72px 0 40px; }

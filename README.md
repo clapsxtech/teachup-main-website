@@ -39,3 +39,14 @@ To change a line, edit both. A new element that needs Malayalam gets its own `da
 the same in both languages. Malayalam letters are always drawn in Anek Malayalam (`assets/fonts/`), English letters
 keep Baloo Chettan 2 and Plus Jakarta Sans.
 
+
+## Course introduction video
+
+The "See what the course is like" section, after the opening statement, plays the YouTube video
+`https://youtu.be/Tu9Hz95ms1Y`. Until it's pressed it is only a picture (`assets/img/intro-1280.webp`, and
+`intro-640.webp` for phones), so the page loads nothing from YouTube; pressing it swaps in the player
+(`youtube-nocookie.com`, `assets/js/main.js`). Without JavaScript the picture is a link to the video on YouTube.
+
+To change the video, edit the YouTube id in `href` and `data-yt` on `.intro__play` in `index.html` and replace the two
+pictures (1280×720 and 640×360 WebP). The play button sits in the thumbnail's gap between its title and the face
+(`.intro__btn` in `style.css`, `left` and `top`); move it if a new thumbnail puts something there.
