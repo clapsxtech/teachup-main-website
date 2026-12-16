@@ -30,9 +30,10 @@ The snippet defines `gtag()`, and the checkout script uses it to send `begin_che
 
 ## Refund promise
 
-The price card and the FAQ promise a full refund within 3 days if the buyer has watched under 10 minutes. The LMS
-enforces and repeats this rule (its refund policy page, receipts and refund check), so keep it in step with LMS
-Settings → Refund window (days) and No refund after watching (minutes).
+The price card and the FAQ promise a full refund within 72 hours (3 days) of buying if the buyer has watched under 10
+minutes. The LMS enforces and repeats this rule (its refund policy page, receipts and refund check) and counts the
+window to the hour: Refund window (days) × 24 hours from payment. Keep the page in step with LMS Settings → Refund
+window (days) and No refund after watching (minutes).
 
 ## Malayalam and English
 
